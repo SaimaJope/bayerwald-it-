@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bayerwald IT-Solutions | IT-Betreuung, Support & IT-Sicherheit</title>
+  <meta name="description" content="IT-Betreuung aus dem Bayerischen Wald: Netzwerk, Wartung, IT-Sicherheit & Backup. Verständlich, schnell, mit festen Ansprechpartnern.">
+  <link rel="canonical" href="https://bayerwald-it.com/">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#12312D">
+  <link rel="icon" type="image/png" href="FAVICON1.png?v=2">
+
+  <!-- Social preview -->
+  <meta property="og:title" content="Bayerwald IT-Solutions">
+  <meta property="og:description" content="Systeme, die laufen. Beratung, die man versteht. Ein Ansprechpartner, den man kennt.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bayerwald-it.com/">
+
+  <!-- Preload hero for faster LCP -->
+  <link rel="preload" as="image" href="assets/img/hero.webp" fetchpriority="high">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/extra.css">
+
+  <!-- LocalBusiness Schema (optional, aber sehr hilfreich für lokal) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Bayerwald IT-Solutions",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Bayerwaldblick 29",
+      "postalCode": "94116",
+      "addressLocality": "Hutthurm",
+      "addressCountry": "DE"
+    },
+    "telephone": "+49 1512 3595099",
+    "email": "info@bayerwald-it.com",
+    "url": "https://bayerwald-it.com/"
+  }
+  </script>
+</head>
+
+<body id="top">
+<canvas id="side-waves"></canvas>
+
+<a class="skip-link" href="#kontakt">Zum Kontakt springen</a>
+
+<nav id="nav">
+  <a href="#top" class="n-mark" role="img" aria-label="Bayerwald IT"></a>
+  <div class="n-right">
+    <span class="n-links-d"><a href="#leistungen">Leistungen</a></span>
+    <span class="n-links-d"><a href="#leistungen-plus">So helfen wir</a></span>
+    <span class="n-links-d"><a href="#ansatz">Wie wir arbeiten</a></span>
+    <span class="n-links-d"><a href="#faq">FAQ</a></span>
+    <span class="n-links-d"><a href="#kontakt">Kontakt</a></span>
+    <a href="#kontakt" class="n-cta">Anfrage senden</a>
+    <button class="burger" type="button" aria-label="Menü öffnen"
+      onclick="document.querySelector('.mob-nav').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mob-nav">
+  <a href="#leistungen" onclick="this.parentElement.classList.remove('open')">Leistungen</a>
+  <a href="#leistungen-plus" onclick="this.parentElement.classList.remove('open')">So helfen wir</a>
+  <a href="#ansatz" onclick="this.parentElement.classList.remove('open')">Wie wir arbeiten</a>
+  <a href="#faq" onclick="this.parentElement.classList.remove('open')">FAQ</a>
+  <a href="#kontakt" onclick="this.parentElement.classList.remove('open')">Kontakt</a>
+
+  <div class="mob-sep" aria-hidden="true"></div>
+
+  <a href="pages/ueber-uns.html" onclick="this.parentElement.classList.remove('open')">&Uuml;ber uns</a>
+  <a href="pages/impressum.html" onclick="this.parentElement.classList.remove('open')">Impressum</a>
+  <a href="pages/datenschutz.html" onclick="this.parentElement.classList.remove('open')">Datenschutz</a>
+</div>
+
+<section class="hero">
+  <div class="hero-img"></div>
+  <canvas id="hero-particles"></canvas>
+  <div class="hero-content">
+    <h1>IT-Betreuung aus dem<br>Bayerischen <span>Wald.</span></h1>
+    <p class="hero-sub">
+      Systeme, die laufen. Beratung, die man versteht. Ein Ansprechpartner, den man kennt.
+    </p>
+
+    <div class="hero-cta-row">
+      <a href="#kontakt" class="hero-cta">Anfrage senden</a>
+      <a class="hero-cta hero-cta-outline" href="tel:+4915123595099">Jetzt anrufen</a>
+    </div>
+
+    <div class="trust-strip" aria-label="Schnellfakten">
+      <div class="trust-item"><strong>Direkt</strong><span>Feste Ansprechpartner</span></div>
+      <div class="trust-item"><strong>Vor Ort</strong><span>Hutthurm &amp; Umgebung</span></div>
+      <div class="trust-item"><strong>Remote</strong><span>deutschlandweit</span></div>
+      <div class="trust-item"><strong>Dokumentiert</strong><span>nachvollziehbar &amp; sauber</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="intro-label" data-reveal>Wer wir sind</div>
+  <div class="intro-text" data-reveal>
+    Wir sind ein <strong>IT-Dienstleister</strong> für Unternehmen und Selbstständige, die sich auf ihr Geschäft konzentrieren wollen, nicht auf ihre IT.
+    Keine Hotline, kein Ticket-Labyrinth. <strong>Direkte Ansprechpartner</strong>, die Ihre Infrastruktur kennen und klar kommunizieren.
+  </div>
+</section>
+
+<section class="svc" id="leistungen">
+  <div class="svc-feature" data-reveal>
+    <div class="svc-feature-img" style="background-image:url('assets/img/work-01.webp');background-size:cover;background-position:center"></div>
+    <div class="svc-feature-body">
+      <div class="svc-num">01</div>
+      <h3>Netzwerk &amp; Infrastruktur</h3>
+      <p>Stabiles LAN/WLAN, Standortvernetzung per VPN, saubere Segmentierung. Wir bauen Netzwerke, die performant sind und mit Ihrem Unternehmen mitwachsen.</p>
+    </div>
+  </div>
+
+  <div class="svc-feature" data-reveal>
+    <div class="svc-feature-img" style="background-image:url('assets/img/work-02.webp');background-size:cover;background-position:center"></div>
+    <div class="svc-feature-body">
+      <div class="svc-num">02</div>
+      <h3>Einrichtung &amp; Wartung</h3>
+      <p>Arbeitsplätze, Server, Spezialsoftware: sauber eingerichtet, vollständig dokumentiert. Updates &amp; Wartung übernehmen wir, damit es stabil bleibt.</p>
+    </div>
+  </div>
+
+  <div class="svc-compact" data-reveal-stagger>
+    <div class="svc-card">
+      <span class="svc-num">03</span>
+      <h4>IT-Support &amp; Helpdesk</h4>
+      <p>Schnelle Hilfe bei Störungen, remote oder vor Ort. Verständlich erklärt, zügig gelöst.</p>
+    </div>
+    <div class="svc-card">
+      <span class="svc-num">04</span>
+      <h4>IT-Sicherheit &amp; Backup</h4>
+      <p>Patch-Management, Endpoint-Schutz, Backup-Strategien mit regelmäßigen Restore-Tests.</p>
+    </div>
+    <div class="svc-card">
+      <span class="svc-num">05</span>
+      <h4>Beratung &amp; Konzept</h4>
+      <p>Unabhängige Beratung zu Strategie, Tools und Architektur. Praxisnah und kostenbewusst.</p>
+    </div>
+    <div class="svc-card">
+      <span class="svc-num">06</span>
+      <h4>Zertifizierungen</h4>
+      <p>TISAX, ISO 27001: Maßnahmenplan, Umsetzung, Dokumentation, Auditvorbereitung.</p>
+    </div>
+    <div class="svc-card">
+      <span class="svc-num">07</span>
+      <h4>Microsoft 365 &amp; Modern Workplace</h4>
+      <p>Einrichtung, Sicherheit (MFA/Conditional Access), Geräteverwaltung, saubere Rechte &amp; Freigaben.</p>
+    </div>
+    <div class="svc-card">
+      <span class="svc-num">08</span>
+      <h4>Support auf Abruf &amp; Wartung</h4>
+      <p>Wenn gewünscht: regelmäßige Checks, Updates und kleine Optimierungen, ohne Laufzeitvertrag, aber mit klarer Absprache.</p>
+    </div>
+  </div>
+</section>
+
+<section class="stmt">
+  <div class="stmt-inner">
+    <h2 data-reveal="left">Herstellerunabhängig. Regional verankert. Wir empfehlen, was <em>funktioniert</em>, nicht was die höchste Marge bringt.</h2>
+    <div class="stmt-meta" data-reveal="right">
+      <div class="stmt-kv">
+        <div class="kv-val">Direkt</div>
+        <div class="kv-key">Feste Ansprechpartner</div>
+      </div>
+      <div class="stmt-kv">
+        <div class="kv-val">Sauber</div>
+        <div class="kv-key">Dokumentation inklusive</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- So helfen wir -->
+<section class="help" id="leistungen-plus">
+  <div class="appr-head" data-reveal>
+    <h2>So können wir helfen</h2>
+    <p>Wir sind zwei Allrounder: schnell drin, pragmatisch, sauber dokumentiert. Hier sind typische Anlässe, bei denen wir am meisten Mehrwert liefern.</p>
+  </div>
+
+  <div class="help-grid" data-reveal-stagger>
+    <article class="help-card">
+      <h3>Soforthilfe bei Störung</h3>
+      <p>Internet weg, Server spinnt, Mails stehen, WLAN bricht ab: wir stabilisieren, finden die Ursache und lassen euch nicht mit Fragezeichen zurück.</p>
+      <a href="#kontakt" class="help-cta" data-prefill="IT-Support / Störung">Anfrage senden</a>
+    </article>
+
+    <article class="help-card">
+      <h3>IT-Sicherheit &amp; Backup</h3>
+      <p>MFA, Updates, Rechte, Backup-Strategie, inklusive Restore-Tests. Wir decken Lücken auf und machen es belastbar.</p>
+      <a href="#kontakt" class="help-cta" data-prefill="IT-Sicherheit / Backup">Anfrage senden</a>
+    </article>
+
+    <article class="help-card">
+      <h3>Netzwerk &amp; WLAN</h3>
+      <p>Stabilität, Abdeckung, Segmentierung, VPN/Standorte: kein Flickwerk, sondern eine Lösung, die wächst.</p>
+      <a href="#kontakt" class="help-cta" data-prefill="Netzwerk / WLAN">Anfrage senden</a>
+    </article>
+
+    <article class="help-card">
+      <h3>Microsoft 365 sauber aufsetzen</h3>
+      <p>Einrichtung, Sicherheit (MFA/Policies), Geräte, Mail, Teams/SharePoint. Verständlich erklärt und sauber umgesetzt.</p>
+      <a href="#kontakt" class="help-cta" data-prefill="Microsoft 365">Anfrage senden</a>
+    </article>
+
+    <article class="help-card">
+      <h3>IT aufräumen &amp; standardisieren</h3>
+      <p>Inventar, Dokumentation, Update-Prozess, Rollen/Rechte. Damit eure IT planbar wird und weniger Zeit frisst.</p>
+      <a href="#kontakt" class="help-cta" data-prefill="Sonstiges">Anfrage senden</a>
+    </article>
+
+    <article class="help-card help-highlight">
+      <h3>Ein klarer Einstieg</h3>
+      <p><strong>Kurzer IT-Check (remote oder vor Ort):</strong> Ist-Stand, Top-Risiken, konkrete To-dos, priorisiert nach Wirkung/Kosten.</p>
+      <a href="#kontakt" class="help-cta" data-prefill="IT-Check / Anfrage">Anfrage senden</a>
+    </article>
+  </div>
+</section>
+
+<section class="appr" id="ansatz">
+  <div class="appr-head" data-reveal>
+    <h2>Wie wir arbeiten</h2>
+    <p>Kein Systemhaus-Vertrag. Wir unterstützen auf Bestellung: transparent, pragmatisch und mit sauberer Übergabe.</p>
+  </div>
+  <div class="appr-list" data-reveal-stagger>
+    <div class="appr-row">
+      <span class="appr-idx">01</span>
+      <span class="appr-title">Anfrage &amp; kurzer Überblick</span>
+      <span class="appr-desc">Sie schildern kurz das Thema. Wir klären die wichtigsten Punkte und ob Remote oder Vor Ort sinnvoll ist.</span>
+    </div>
+    <div class="appr-row">
+      <span class="appr-idx">02</span>
+      <span class="appr-title">Klare Absprachen</span>
+      <span class="appr-desc">Wir geben eine ehrliche Einschätzung zu Aufwand, Priorität und möglichem Vorgehen, auf Wunsch als Angebot oder nach Aufwand.</span>
+    </div>
+    <div class="appr-row">
+      <span class="appr-idx">03</span>
+      <span class="appr-title">Umsetzung &amp; Tests</span>
+      <span class="appr-desc">Wir setzen die Lösung um, testen die Funktion und halten Sie über die Schritte auf dem Laufenden, ohne unnötiges Drumherum.</span>
+    </div>
+    <div class="appr-row">
+      <span class="appr-idx">04</span>
+      <span class="appr-title">Übergabe &amp; nächste Schritte</span>
+      <span class="appr-desc">Sie bekommen eine saubere Übergabe inkl. Dokumentation/Empfehlungen. Weitere Unterstützung jederzeit auf Abruf.</span>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="appr-head" data-reveal>
+    <h2>FAQ</h2>
+    <p>Die häufigsten Fragen, kurz beantwortet.</p>
+  </div>
+
+  <div class="faq-grid" data-reveal-stagger>
+    <details class="faq-item">
+      <summary>Arbeitet ihr wie ein Systemhaus mit Laufzeitvertrag?</summary>
+      <p>Nein. Wir sind zwei selbstständige IT-Dienstleister und arbeiten projektbasiert oder nach Aufwand, ohne Mindestlaufzeiten und ohne „Paketlogik“.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Wie läuft eine Anfrage ab?</summary>
+      <p>Sie melden sich per Formular oder Telefon. Wir klären kurz das Ziel, besprechen die nächsten Schritte und stimmen Termin, Zugriff (Remote) oder Vor-Ort ab.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Macht ihr auch Vor-Ort-Termine?</summary>
+      <p>Ja. Remote ist oft schneller, aber bei Hardware, Netzwerk/WLAN oder Standortthemen kommen wir natürlich auch vor Ort in der Region Hutthurm/Bayerischer Wald.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Unterstützt ihr Microsoft 365?</summary>
+      <p>Ja. Einrichtung, Sicherheit (MFA/Policies), Geräte, Mail sowie Teams/SharePoint und saubere Rechte. Verständlich erklärt und ordentlich umgesetzt.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Könnt ihr bei einer Störung kurzfristig helfen?</summary>
+      <p>In vielen Fällen ja. Je nach Auslastung und Situation prüfen wir direkt, ob wir sofort remote unterstützen können oder schnell einen Vor-Ort-Termin einplanen.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Wie rechnet ihr ab?</summary>
+      <p>Transparent: entweder nach Aufwand (Stundensatz) oder als Angebot/Festpreis für klar abgrenzbare Projekte. Vorab sprechen wir offen über den Rahmen.</p>
+    </details>
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="contact-left" data-reveal>
+    <h2>Lassen Sie uns reden.</h2>
+    <p>Ob konkretes Problem oder allgemeine Frage: Wir nehmen uns Zeit für ein erstes Gespräch. Unverbindlich, ohne Verkaufsdruck.</p>
+    <div class="contact-info">
+      <div><span class="ci-label">Tel</span><span class="ci-val"><a href="tel:+4915123595099">+49 1512 3595099</a></span></div>
+      <div><span class="ci-label">Mail</span><span class="ci-val"><a href="mailto:info@bayerwald-it.com">info@bayerwald-it.com</a></span></div>
+      <div><span class="ci-label">Ort</span><span class="ci-val">Hutthurm / Bayerischer Wald</span></div>
+    </div>
+  </div>
+
+  <div class="c-form" data-reveal>
+    <form id="kontakt-form" action="send.php" method="POST" novalidate aria-label="Kontaktformular">
+      <div class="c-form-row">
+        <input type="text" name="name" id="f-name" placeholder="Name*" autocomplete="name" required>
+        <input type="text" name="firma" placeholder="Firma" autocomplete="organization">
+      </div>
+
+      <select name="thema" id="f-thema" aria-label="Thema">
+        <option value="" selected>Thema wählen (optional)</option>
+        <option>IT-Support / Störung</option>
+        <option>IT-Sicherheit / Backup</option>
+        <option>Microsoft 365</option>
+        <option>Netzwerk / WLAN</option>
+        <option>Zertifizierung (ISO/TISAX)</option>
+        <option>Sonstiges</option>
+      </select>
+
+      <input type="email" name="email" id="f-email" placeholder="E-Mail-Adresse*" autocomplete="email" required>
+      <input type="tel" name="telefon" placeholder="Telefon (optional)" autocomplete="tel" inputmode="tel">
+
+      <textarea name="nachricht" id="f-nachricht" placeholder="Wie können wir Ihnen helfen?*" required></textarea>
+
+      <!-- Honeypot (zusätzlich gegen Bots) -->
+      <div class="hp-field" aria-hidden="true">
+        <label>Bitte leer lassen</label>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+      </div>
+
+      <label class="c-consent">
+        <input type="checkbox" id="consent-check" name="datenschutz" required>
+        <span>Ich stimme der Verarbeitung meiner Daten gemäß der <a href="pages/datenschutz.html">Datenschutzerklärung</a> zu.*</span>
+      </label>
+
+      <div class="c-form-error" id="form-error" hidden></div>
+      <button type="submit" id="form-submit">Nachricht senden</button>
+    </form>
+
+    <div class="c-form-success" id="form-success" hidden>
+      <p class="c-success-head">Vielen Dank.</p>
+      <p class="c-success-body">Ihre Nachricht ist bei uns eingegangen. Wir melden uns in Kürze.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="ft-inner">
+    <div class="ft-brand-block">
+      <div class="ft-brand-row">
+        <img class="ft-logo" src="logo/logo.svg" alt="Bayerwald IT-Solutions Logo" loading="lazy">
+        <div class="ft-name">Bayerwald IT-Solutions</div>
+      </div>
+      <address class="ft-address">Bayerwaldblick 29 &middot; 94116 Hutthurm &middot; <a href="tel:+4915123595099">+49&nbsp;1512&nbsp;3595099</a></address>
+      <div class="ft-copy">&copy; 2025-<span class="ft-year">2026</span> Bayerwald IT-Solutions</div>
+    </div>
+    <div class="ft-links">
+      <a href="pages/ueber-uns.html">&Uuml;ber uns</a>
+      <a href="pages/impressum.html">Impressum</a>
+      <a href="pages/datenschutz.html">Datenschutz</a>
+    </div>
+  </div>
+</footer>
+
+<div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie-Hinweis" hidden>
+  <p>Diese Website verwendet nur technisch notwendige Speicherung (z.B. für diesen Hinweis). Keine Tracking- oder Analyse-Cookies. <a href="pages/datenschutz.html">Datenschutzerklärung</a></p>
+  <button id="cookie-accept" type="button">Verstanden</button>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/particles.js"></script>
+<script src="js/waves.js"></script>
+<script src="js/gdpr.js"></script>
+</body>
+</html>

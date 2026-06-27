@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impressum | Bayerwald IT-Solutions</title>
+  <link rel="icon" type="image/png" href="../FAVICON1.png?v=2">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/extra.css">
+
+  <style>
+    .legal-wrap { max-width: 980px; margin: 0 auto; padding: 120px 20px 60px; }
+    .legal-wrap h1 { margin-bottom: 12px; }
+    .legal-wrap h2 { margin-top: 28px; }
+    .legal-wrap p, .legal-wrap li { line-height: 1.6; }
+    .legal-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 18px; padding: 18px; }
+    .legal-card a { text-decoration: underline; }
+    .legal-muted { opacity: 0.85; }
+  </style>
+</head>
+
+<body class="static-nav">
+  <canvas id="side-waves"></canvas>
+
+  <nav id="nav" class="solid">
+    <a href="/" class="n-mark" role="img" aria-label="Bayerwald IT"></a>
+    <div class="n-right">
+      <span class="n-links-d"><a href="/#leistungen">Leistungen</a></span>
+      <span class="n-links-d"><a href="/#ansatz">Ansatz</a></span>
+      <span class="n-links-d"><a href="/#kontakt">Kontakt</a></span>
+      <a href="/#kontakt" class="n-cta">Beratung anfragen</a>
+      <div class="burger" onclick="document.querySelector('.mob-nav').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mob-nav">
+    <a href="/#leistungen" onclick="this.parentElement.classList.remove('open')">Leistungen</a>
+    <a href="/#ansatz" onclick="this.parentElement.classList.remove('open')">Ansatz</a>
+    <a href="/#kontakt" onclick="this.parentElement.classList.remove('open')">Kontakt</a>
+  </div>
+
+  <main class="legal-wrap">
+    <div class="intro-label" data-reveal>Rechtliches</div>
+    <h1 data-reveal>Impressum</h1>
+    <p class="legal-muted" data-reveal>Angaben gemäß § 5 DDG</p>
+
+    <div class="legal-card" data-reveal>
+      <h2>Anbieter</h2>
+      <p>
+        <strong>Segl Felix & Winkels Sandro GbR</strong><br>
+		Bayerwald IT-Solutions<br>
+        Bayerwaldblick 29<br>
+        94116 Hutthurm<br>
+        Deutschland
+      </p>
+
+      <h2>Gesellschafter</h2>
+      <ul>
+        <li>Sandro Winkels</li>
+        <li>Felix Segl</li>
+      </ul>
+
+      <h2>Kontakt</h2>
+      <p>
+        Telefon: <a href="tel:+4915123595099">+49 1512 3595099</a><br>
+        E-Mail: <a href="mailto:info@bayerwald-it.com">info@bayerwald-it.com</a>
+      </p>
+
+      <h2>Umsatzsteuer</h2>
+      <p>
+        Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: <strong>DE458156856</strong>
+      </p>
+
+      <!-- Optional: Nur nötig bei journalistisch-redaktionellen Inhalten -->
+      <h2>Inhaltlich Verantwortlicher</h2>
+      <p>
+        Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV:<br>
+        <strong>Segl Felix & Winkels Sandro GbR</strong>, Bayerwaldblick 29, 94116 Hutthurm
+      </p>
+
+      <h2>Streitbeilegung</h2>
+      <p>
+        Wir sind nicht verpflichtet und nicht bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+      </p>
+
+      <h2>Haftung für Inhalte</h2>
+      <p>
+        Als Diensteanbieter sind wir für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich.
+      </p>
+
+      <h2>Haftung für Links</h2>
+      <p>
+        Diese Website enthält ggf. Links zu externen Websites Dritter. Auf deren Inhalte haben wir keinen Einfluss.
+      </p>
+
+      <h2>Urheberrecht</h2>
+      <p>
+        Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht.
+      </p>
+
+      <p class="legal-muted">
+        Datenschutz: Bitte beachten Sie zusätzlich unsere <a href="datenschutz.html">Datenschutzerklärung</a>.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="ft-inner">
+      <div class="ft-brand-block">
+        <div class="ft-brand-row">
+          <img class="ft-logo" src="/logo/logo.svg" alt="Bayerwald IT-Solutions Logo" loading="lazy">
+          <div class="ft-name">Bayerwald IT-Solutions</div>
+        </div>
+        <address class="ft-address">Bayerwaldblick 29 &middot; 94116 Hutthurm &middot; <a href="tel:+4915123595099">+49&nbsp;1512&nbsp;3595099</a></address>
+        <div class="ft-copy">&copy; 2025-<span class="ft-year">2026</span> Bayerwald IT-Solutions</div>
+      </div>
+      <div class="ft-links">
+        <a href="ueber-uns.html">&Uuml;ber uns</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/waves.js"></script>
+</body>
+</html>

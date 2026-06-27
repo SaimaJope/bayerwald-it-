@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Über uns | Bayerwald IT-Solutions</title>
+  <link rel="icon" type="image/png" href="../FAVICON1.png?v=2">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/extra.css">
+</head>
+
+<body class="static-nav">
+  <canvas id="side-waves"></canvas>
+
+  <nav id="nav" class="solid">
+    <a href="/" class="n-mark" role="img" aria-label="Bayerwald IT"></a>
+    <div class="n-right">
+      <span class="n-links-d"><a href="/#leistungen">Leistungen</a></span>
+      <span class="n-links-d"><a href="/#leistungen-plus">So helfen wir</a></span>
+      <span class="n-links-d"><a href="/#ansatz">Ansatz</a></span>
+      <span class="n-links-d"><a href="/#faq">FAQ</a></span>
+      <span class="n-links-d"><a href="/#kontakt">Kontakt</a></span>
+      <a href="/#kontakt" class="n-cta">Beratung anfragen</a>
+      <div class="burger" onclick="document.querySelector('.mob-nav').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mob-nav">
+    <a href="/#leistungen" onclick="this.parentElement.classList.remove('open')">Leistungen</a>
+    <a href="/#leistungen-plus" onclick="this.parentElement.classList.remove('open')">So helfen wir</a>
+    <a href="/#ansatz" onclick="this.parentElement.classList.remove('open')">Ansatz</a>
+    <a href="/#faq" onclick="this.parentElement.classList.remove('open')">FAQ</a>
+    <a href="/#kontakt" onclick="this.parentElement.classList.remove('open')">Kontakt</a>
+  </div>
+
+  <main class="legal-wrap">
+    <div class="intro-label" data-reveal>Über uns</div>
+<h1 data-reveal>Bayerwald IT-Solutions</h1>
+<p class="legal-muted" data-reveal>IT-Unterstützung, die verständlich bleibt: regional verankert, remote stark.</p>
+
+<div class="legal-card" data-reveal>
+  <h2>Wer wir sind</h2>
+  <p>
+    Wir sind <strong>Sandro Winkels</strong> und <strong>Felix Segl</strong>, zwei selbstständige IT-Allrounder.
+    Unser Fokus: IT, die im Alltag zuverlässig funktioniert, sauber dokumentiert ist und sich an euer Budget anpasst.
+  </p>
+
+  <h2>Wie wir arbeiten</h2>
+  <ul>
+    <li><strong>Direkt:</strong> feste Ansprechpartner, kein Ticket-Dschungel.</li>
+    <li><strong>Pragmatisch:</strong> Lösungen, die passen, nicht überdimensioniert.</li>
+    <li><strong>Sicher:</strong> Backup, Updates, MFA, Rechte, ohne Panikmache.</li>
+    <li><strong>Dokumentiert:</strong> nachvollziehbar für euch, eure Mitarbeitenden und spätere Änderungen.</li>
+  </ul>
+
+  <h2>Wo wir unterstützen</h2>
+  <p>
+    Vor Ort rund um Hutthurm / Bayerischer Wald sowie remote deutschlandweit, je nachdem, was schneller und sinnvoller ist.
+  </p>
+
+  <h2>Kontakt</h2>
+  <p>
+    Telefon: <a href="tel:+4915123595099">+49 1512 3595099</a><br>
+    E-Mail: <a href="mailto:info@bayerwald-it.com">info@bayerwald-it.com</a>
+  </p>
+</div>
+  </main>
+
+  <footer>
+    <div class="ft-inner">
+      <div class="ft-brand-block">
+        <div class="ft-brand-row">
+          <img class="ft-logo" src="/logo/logo.svg" alt="Bayerwald IT-Solutions Logo" loading="lazy">
+          <div class="ft-name">Bayerwald IT-Solutions</div>
+        </div>
+        <address class="ft-address">Bayerwaldblick 29 &middot; 94116 Hutthurm &middot; <a href="tel:+4915123595099">+49&nbsp;1512&nbsp;3595099</a></address>
+        <div class="ft-copy">&copy; 2025-<span class="ft-year">2026</span> Bayerwald IT-Solutions</div>
+      </div>
+      <div class="ft-links">
+        <a href="ueber-uns.html">&Uuml;ber uns</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/waves.js"></script>
+</body>
+</html>

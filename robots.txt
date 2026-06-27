@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /private/
+Disallow: /send.php
+
+Sitemap: https://bayerwald-it.com/sitemap.xml
